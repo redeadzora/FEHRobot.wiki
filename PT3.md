@@ -1,0 +1,1 @@
+The PT3 branch contains the code for Performance Test 3, in which the robot was required to drive up the ramp, and press the 3 buttons. This code doesn't press the buttons in order, but instead just rams the robot into the buttons.
