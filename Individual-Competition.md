@@ -1,0 +1,1 @@
+This branch contains the code used for the Individual Competition, in which the robot has to complete all tasks, and the best test will be used for seeding in the Final Competition.
